@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="id.antasari.internbridge_230104040213.main.home.HomeFragment"
+        android:label="Home">
+
+        <action
+            android:id="@+id/action_home_to_profile"
+            app:destination="@id/profileFragment"/>
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="id.antasari.internbridge_230104040213.main.profile.ProfileFragment"
+        android:label="Profile"/>
+
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="id.antasari.internbridge_230104040213.main.message.list.ChatFragment"
+        android:label="Chat">
+
+        <action
+            android:id="@+id/action_chat_to_chatDetail"
+            app:destination="@id/chatDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/chatDetailFragment"
+        android:name="id.antasari.internbridge_230104040213.main.message.detail.ChatDetailFragment"
+        android:label="Chat Detail"/>
+
+</navigation>

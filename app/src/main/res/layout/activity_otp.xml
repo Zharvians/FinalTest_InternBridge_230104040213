@@ -1,0 +1,25 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="Verifikasi OTP"
+        android:textSize="24sp"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/etOtp"
+        android:hint="Masukkan OTP"
+        android:inputType="number"/>
+
+    <Button
+        android:text="Verifikasi"/>
+
+    <TextView
+        android:id="@+id/tvResend"
+        android:text="Kirim ulang OTP"/>
+
+</LinearLayout>

@@ -1,0 +1,17 @@
+<resources>
+    <!-- HOME BACKGROUND -->
+    <color name="home_bg">#F5F7FB</color>
+    <color name="home_card">#FFFFFF</color>
+
+    <!-- HOME TEXT -->
+    <color name="home_text_primary">#111827</color>
+    <color name="home_text_secondary">#6B7280</color>
+
+    <!-- HOME ACCENT -->
+    <color name="home_primary">#4F46E5</color>
+    <color name="home_secondary">#7C3AED</color>
+
+    <!-- HOME ICON -->
+    <color name="home_icon_primary">#FFFFFF</color>
+    <color name="home_icon_secondary">#E5E7EB</color>
+</resources>

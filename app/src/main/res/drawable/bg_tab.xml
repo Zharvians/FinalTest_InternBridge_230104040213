@@ -1,0 +1,19 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Selected tab -->
+    <item android:state_selected="true">
+        <shape>
+            <solid android:color="@color/primary"/>
+            <corners android:radius="20dp"/>
+        </shape>
+    </item>
+
+    <!-- Unselected -->
+    <item>
+        <shape>
+            <solid android:color="@color/card"/>
+            <corners android:radius="20dp"/>
+        </shape>
+    </item>
+
+</selector>

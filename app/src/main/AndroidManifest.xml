@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="id.antasari.internbridge_230104040213">
+
+    <application
+        android:name=".InternBridgeApp"
+        android:allowBackup="true"
+        android:label="InternBridge"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.InternBridge">
+
+        <!-- ENTRY POINT -->
+        <activity
+            android:name=".auth.splash.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.InternBridge.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- AUTH -->
+        <activity android:name=".auth.onboarding.OnboardingActivity"/>
+        <activity android:name=".auth.login.LoginActivity"/>
+        <activity android:name=".auth.register.RegisterActivity"/>
+        <activity android:name=".auth.role.RoleSelectionActivity"/>
+
+        <!-- MAIN -->
+        <activity android:name=".main.MainActivity"/>
+
+        <!-- ADMIN -->
+        <activity
+            android:name=".admin.AdminDashboardActivity"
+            android:exported="false"/>
+
+    </application>
+</manifest>
